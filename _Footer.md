@@ -1,1 +1,1 @@
-Content is copyright © Open-MBEE Community authors, released under [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/), view the full [[Legal Disclaimer|Notice]]
+Content is copyright © Open-MBEE Community authors, released under [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/), view the full [[Legal Disclaimer|Legal-Disclaimer-and-Notices]]
