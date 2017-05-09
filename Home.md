@@ -1,1 +1,5 @@
-Welcome to the open-mbee.github.io wiki!
+Welcome to the Open-MBEE developer community wiki!
+
+Our weekly committers meeting is Tuesdays at 1:00pm Pacific.
+
+[[Weekly Meeting Notes|Committers-Weekly-Meeting]]
