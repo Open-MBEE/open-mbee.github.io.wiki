@@ -2,7 +2,6 @@
 Return to: [[Committers-Weekly-Meeting]]
 
 ## AGENDA:
-* First Joint Meeting
 * EMS2/MMS3 open action items
 * Community Issues
 * Status
