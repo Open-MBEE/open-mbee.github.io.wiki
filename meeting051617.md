@@ -7,6 +7,7 @@ Return to: [[Committers-Weekly-Meeting]]
      * Do we want to integrate it with the home site?
   * Moved the meeting 1pm Pacific
 * Community Issues
+  * Boeing is now officially on C5!
   * MATHJax Greg installed it locally CDN is blocked by Boeing
     * Downloaded latest and run it locally from the webapps/alfresco directory and fixed the url
     * Might be able to deploy from Artifactory
