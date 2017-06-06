@@ -5,3 +5,4 @@
 * [[Meeting 4/25/17|meet042517]]
 * [[Meeting 5/09/17|meet050917]]
 * [[Meeting 5/30/17|meet053017]]
+* [[Meeting 6/06/17|meet060617]]
