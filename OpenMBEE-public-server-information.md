@@ -10,7 +10,7 @@ openmbeeguest/guest
 
 The Teamwork Cloud server can be reached from a MagicDraw Client with: twc.openmbee.org:10000
 It requires ssl certificates installed on the MagicDraw Client side.
-Copy and paste the two attached files, cert.pass and cert.jks, into your Magic Draw, or Cameo Systems Modeler, installation "certs" directory
+Copy and paste the [two cert files](https://github.com/Open-MBEE/open-mbee.github.io/tree/master/openmbee-public-server/twc/certs), cert.pass and cert.jks, into your Magic Draw, or Cameo Systems Modeler, installation "certs" directory
 
 The TWC server provides a guest account, which provides read-only access to the available projects:
 openmbeeguest/guest
