@@ -1,0 +1,30 @@
+[NoMagic](http://nomagic.com) is hosting a publicly accessible modeling infrastructure for open source projects.
+
+The infrastructure consists currently of:
+* Teamwork Cloud Server - twc.openmbee.org
+* Model Management Repository and View Editor - mms.openmbee.org
+
+The View Editor web application can be reached here: [mms.openmbee.org](https://mms.openmbee.org)
+There is a guest account which allows you to view content in read-only mode:
+openmbeeguest/guest
+
+The Teamwork Cloud server can be reached from a MagicDraw Client with: twc.openmbee.org:10000
+It requires ssl certificates installed on the MagicDraw Client side.
+Copy and paste the two attached files, cert.pass and cert.jks, into your Magic Draw, or Cameo Systems Modeler, installation "certs" directory
+
+The TWC server provides a guest account, which provides read-only access to the available projects:
+openmbeeguest/guest
+
+Using the Model Development Kit (MDK) allows you to perform coordinated synchronizations between 
+TWC and MMS/VE.
+It requires the [MDK plugin](https://bintray.com/openmbee) to be installed.
+Import the MDK plugin via the Resources/Plug-in Manager under the Help menu
+Once you have imported the MDK plugin you will need to re-start MD
+You should now see the MDK and MMS menu items to the left of the Help menu in your MD client.
+Select the MMS/Login menu item and log into the openMBEE MMS server using your openMBEE MMS user name and password. 
+
+In order to upload or sync a project with TWC and MMS you need to apply the <<modelmanagementsystem>> stereotype
+to your model top-level element and set the MMS URL in its properties.
+The MMS URL to be configured is: https://mms.openmbee.org
+
+Requests to create organizations and projects on the server direct to [Community](https://groups.google.com/forum/#!forum/openmbee)
