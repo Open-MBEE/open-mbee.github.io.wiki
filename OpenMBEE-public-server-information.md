@@ -23,7 +23,7 @@ Once you have imported the MDK plugin you will need to re-start MD
 You should now see the MDK and MMS menu items to the left of the Help menu in your MD client.
 Select the MMS/Login menu item and log into the openMBEE MMS server using your openMBEE MMS user name and password. 
 
-In order to upload or sync a project with TWC and MMS you need to apply the <<modelmanagementsystem>> stereotype
+In order to upload or sync a project with TWC and MMS you need to apply the <verbatim><<modelmanagementsystem>></> stereotype
 to your model top-level element and set the MMS URL in its properties.
 The MMS URL to be configured is: https://mms.openmbee.org
 
