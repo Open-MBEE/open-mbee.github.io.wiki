@@ -27,4 +27,4 @@ In order to upload or sync a project with TWC and MMS you need to apply the `<<m
 to your model top-level element and set the MMS URL in its properties.
 The MMS URL to be configured is: https://mms.openmbee.org
 
-Requests to create organizations and projects on the server direct to [Community](https://groups.google.com/forum/#!forum/openmbee)
+For requests to create organizations and projects on the server contac Jason Wilson (jwilson@nomagic.com)
