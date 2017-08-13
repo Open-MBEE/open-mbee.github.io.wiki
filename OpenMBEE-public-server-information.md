@@ -47,3 +47,5 @@ to your model top-level element and set the MMS URL in its properties.
 The MMS URL to be configured is: https://mms.openmbee.org
 
 For requests to create organizations and projects on the server contact Jason Wilson (jwilson@nomagic.com)
+This is the 
+[server's organization](https://mms.openmbee.org/alfresco/mmsapp/mms.html#/projects/PROJECT-938b383e-4b77-4513-b13c-a60bd61043c0/master/documents/_18_5_1_e64033a_1497574405073_939815_4154/full#_18_5_1_e64033a_1497893434401_788961_9227)
