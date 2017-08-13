@@ -37,7 +37,7 @@ openmbeeguest/guest
 Using the Model Development Kit (MDK) allows you to perform coordinated synchronizations between 
 TWC and MMS/VE.
 It requires the [MDK plugin](https://bintray.com/openmbee) to be installed.
-Import the MDK plugin via the Resources/Plug-in Manager under the Help menu
+Import the MDK plugin via the Resources/Plug-in Manager under the Help menu.
 Once you have imported the MDK plugin you will need to re-start MD
 You should now see the MDK and MMS menu items to the left of the Help menu in your MD client.
 Select the MMS/Login menu item and log into the openMBEE MMS server using your openMBEE MMS user name and password. 
@@ -46,4 +46,4 @@ In order to upload or sync a project with TWC and MMS you need to apply the `<<m
 to your model top-level element and set the MMS URL in its properties.
 The MMS URL to be configured is: https://mms.openmbee.org
 
-For requests to create organizations and projects on the server contac Jason Wilson (jwilson@nomagic.com)
+For requests to create organizations and projects on the server contact Jason Wilson (jwilson@nomagic.com)
