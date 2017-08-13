@@ -18,7 +18,7 @@ openmbeeguest/guest
 ![](https://github.com/Open-MBEE/open-mbee.github.io/blob/master/images/login03.jpg)
 
 * Browse document
-https://github.com/Open-MBEE/open-mbee.github.io/blob/master/images/login07.jpg
+![](https://github.com/Open-MBEE/open-mbee.github.io/blob/master/images/login07.jpg)
 
 The Teamwork Cloud server can be reached from a MagicDraw Client with: twc.openmbee.org:10000
 It requires ssl certificates installed on the MagicDraw Client side.
