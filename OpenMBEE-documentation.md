@@ -3,3 +3,4 @@
 * MMS:
    * [https://github.com/Open-MBEE/mms/tree/develop/mms-ent/docs](https://github.com/Open-MBEE/mms/tree/develop/mms-ent/docs)
    * [https://github.com/Open-MBEE/mms/tree/develop/mms-ent/repo-amp/src/main/amp/web/mms/raml](https://github.com/Open-MBEE/mms/tree/develop/mms-ent/repo-amp/src/main/amp/web/mms/raml)
+   * [https://mms.openmbee.org/alfresco/mms/raml/index.html](https://mms.openmbee.org/alfresco/mms/raml/index.html)
