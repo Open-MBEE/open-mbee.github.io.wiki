@@ -28,7 +28,7 @@ The TWC server provides a guest account, which provides read-only access to the 
 openmbeeguest/guest
 
 * Login
-![](https://github.com/Open-MBEE/open-mbee.github.io/blob/master/images/login05.jpg)
+![](https://github.com/Open-MBEE/open-mbee.github.io/blob/master/images/login05.png)
 
 * Browse projects
 ![](https://github.com/Open-MBEE/open-mbee.github.io/blob/master/images/login06.jpg)
