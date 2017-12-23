@@ -20,6 +20,10 @@ openmbeeguest/guest
 * Browse document
 ![](https://github.com/Open-MBEE/open-mbee.github.io/blob/master/images/login07.jpg)
 
+* Change password (video)
+
+[![MMS Password Change](https://img.youtube.com/vi/DKqMz4mMGQo/0.jpg)](https://www.youtube.com/watch?v=DKqMz4mMGQo)
+
 The Teamwork Cloud server can be reached from a MagicDraw Client with: twc.openmbee.org:**8080**
 It requires ssl certificates installed on the MagicDraw Client side.
 Copy and paste the [two cert files](https://github.com/Open-MBEE/open-mbee.github.io/tree/master/openmbee-public-server/twc/certs), cert.pass and cert.jks, into your Magic Draw, or Cameo Systems Modeler, installation "MagicDraw/certs" directory. You require as a client MagicDraw 18.5 SP2 to login.
@@ -42,7 +46,7 @@ Once you have imported the MDK plugin you will need to re-start MD
 You should now see the MDK and MMS menu items to the left of the Help menu in your MD client.
 Select the MMS/Login menu item and log into the openMBEE MMS server using your openMBEE MMS user name and password. 
 
-In order to upload or sync a project with TWC and MMS you need to apply the `<<modelmanagementsystem>>` stereotype
+In order to upload or sync a project with TWC and MMS you need to apply the `<<ModelManagementSystem>>` stereotype
 to your model top-level element and set the MMS URL in its properties.
 The MMS URL to be configured is: https://mms.openmbee.org
 
