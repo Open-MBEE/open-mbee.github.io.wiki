@@ -22,7 +22,7 @@ openmbeeguest/guest
 
 * Change password (video)
 
-[![MMS Password Change](https://img.youtube.com/vi/DKqMz4mMGQo/0.jpg)](https://www.youtube.com/watch?v=DKqMz4mMGQo)
+[![MMS Password Change](https://img.youtube.com/vi/NmJuShest4k/0.jpg)](https://www.youtube.com/watch?v=NmJuShest4k)
 
 The Teamwork Cloud server can be reached from a MagicDraw Client with: twc.openmbee.org:**8080**
 It requires ssl certificates installed on the MagicDraw Client side.
