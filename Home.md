@@ -1,1 +1,2 @@
-[[OpenMBEE public server information|OpenMBEE-public-server-information]]
+* [[OpenMBEE documentation|OpenMBEE-documentation]]
+* [[OpenMBEE public server information|OpenMBEE-public-server-information]]
