@@ -1,5 +1,5 @@
 * MDK/Docgen: [https://github.com/Open-MBEE/mdk/tree/develop/src/main/dist/manual](https://github.com/Open-MBEE/mdk/tree/develop/src/main/dist/manual)
-* MDK/Systems Reasoner: [https://github.com/Open-MBEE/mdk/blob/develop/src/main/dist/manual/MDK%20Systems%20Reasoner%20UserGuide.pdf][https://github.com/Open-MBEE/mdk/blob/develop/src/main/dist/manual/MDK%20Systems%20Reasoner%20UserGuide.pdf]
+* MDK/Systems Reasoner: [https://github.com/Open-MBEE/mdk/blob/develop/src/main/dist/manual/MDK%20Systems%20Reasoner%20UserGuide.pdf](https://github.com/Open-MBEE/mdk/blob/develop/src/main/dist/manual/MDK%20Systems%20Reasoner%20UserGuide.pdf)
 * ViewEditor: [https://github.com/Open-MBEE/EMS-Webapp/tree/develop/Documents](https://github.com/Open-MBEE/EMS-Webapp/tree/develop/Documents)
 * MMS:
    * [https://github.com/Open-MBEE/mms/tree/develop/mms-ent/docs](https://github.com/Open-MBEE/mms/tree/develop/mms-ent/docs)
