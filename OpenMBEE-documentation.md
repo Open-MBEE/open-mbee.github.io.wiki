@@ -1,4 +1,4 @@
-* MDK/Docgen: [https://github.com/Open-MBEE/mdk/tree/support/3.x/src/main/dist/manual](https://github.com/Open-MBEE/mdk/tree/support/3.x/src/main/dist/manual)
+* MDK/DocGen: [https://github.com/Open-MBEE/mdk/tree/support/3.x/src/main/dist/manual](https://github.com/Open-MBEE/mdk/tree/support/3.x/src/main/dist/manual)
 * MDK/Systems Reasoner: [https://github.com/Open-MBEE/mdk/blob/develop/src/main/dist/manual/MDK%20Systems%20Reasoner%20UserGuide.pdf](https://github.com/Open-MBEE/mdk/blob/develop/src/main/dist/manual/MDK%20Systems%20Reasoner%20UserGuide.pdf)
 * ViewEditor: [https://github.com/Open-MBEE/ve/tree/develop/Documents](https://github.com/Open-MBEE/ve/tree/develop/Documents)
 * MMS:
