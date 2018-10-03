@@ -4,6 +4,6 @@
 * MMS:
    * [https://github.com/Open-MBEE/mms/tree/develop/mms-ent/docs](https://github.com/Open-MBEE/mms/tree/develop/mms-ent/docs)
    * [https://github.com/Open-MBEE/mms/tree/develop/mms-ent/repo-amp/src/main/amp/web/mms](https://github.com/Open-MBEE/mms/tree/develop/mms-ent/repo-amp/src/main/amp/web/mms)
-   * [https://mms.openmbee.org/alfresco/mms/raml/index.html](https://mms.openmbee.org/alfresco/mms/raml/index.html)
+   * [https://mms.openmbee.org/alfresco/mms/swagger-ui/](https://mms.openmbee.org/alfresco/mms/swagger-ui/)
 
 * Compatibility Matrix: [https://github.com/Open-MBEE/open-mbee.github.io/blob/master/compat%20matrix.pdf](https://github.com/Open-MBEE/open-mbee.github.io/blob/master/compat%20matrix.pdf)
