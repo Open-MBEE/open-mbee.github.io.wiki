@@ -1,3 +1,5 @@
+[◀ Back to Publications](./Publications) 
+
 | Title                                                                                                                                                                                                      | Author                                                                             | Organization                                                                |
 |:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------|:----------------------------------------------------------------------------|
 | [Systems Engineering Transformation using Model Centric Engineering with Digital Signoffs](https://drive.google.com/file/d/196LRJOeziiXY1I3CjDL-DYN9eTKrTugd/view?usp=sharing)                             | Mark Blackburn, Benjamin Kruse, Cliff Whitcomb Marlin, Ballard, Adam Baker         | Stevens Institute of Technology, Systems Engineering Research Center (SERC) |
@@ -19,3 +21,5 @@
 | [Operative, Architecture-Based Technical Knowledge Management](https://drive.google.com/file/d/1jGQzebWIn6keUpAZlj8E0GjH494s-hPX/view?usp=sharing)                                                         | Florian Schummer                                                                   | Technical University of Munich                                              |
 | [Publishing federated systems models (digital thread) in OpenMBEE using Syndeia](https://drive.google.com/drive/folders/1vD1Jtek-3sqdG6np_8G4iUDZ_mPFcWw9?usp=sharing)                                     | Manas Bajaj, Brian Miller                                                          | Intercax                                                                    |
 | [Designing and managing software interfaces for the ELT ](https://drive.google.com/file/d/1PyNGB3ELwTG8UF_wSg2vpH0i02H4DiBj/view?usp=sharing)                                                              | G. Chiozzi, L.Andolfato, M. Kiekebusch, N. Kornweibel, M. Schilling, M. Zamparelli | European Southern Observatory                                               |
+
+[◀ Back to Publications](./Publications) 
