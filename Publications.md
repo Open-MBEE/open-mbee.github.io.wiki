@@ -3,4 +3,6 @@
 
 ## Publications
 
-[➤ View Recent Publications](./"OpenMBEE Publications") | [➤ View Older Publications](./"Community Publications")
+[➤ View OpenMBEE Publications](./OpenMBEE-Publications)
+
+[➤ Community Publications](./Community-Publications)
