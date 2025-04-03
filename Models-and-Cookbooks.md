@@ -1,6 +1,8 @@
+[◀ Back to OpenMBEE](https://www.openmbee.org/) 
+***
+
 OpenMBEE has several open source modeling projects built within the OpenMBEE Software.
 
-<br>
 
 #### Thirty Meter Telescope SysML Model
 
@@ -8,7 +10,6 @@ TMT is currently being developed by the [TMT Observatory Corporation](http://www
 
 The SysML model is accessible on [github](https://github.com/Open-MBEE/TMT-SysML-Model). The engineering documents created from the model are accessible on [mms.openmbee.org](https://mms.openmbee.org/alfresco/mmsapp/mms.html#/projects/PROJECT-d94630c2-576c-4edd-a8cd-ae3ecd25d16c/master).
 
-<br>
 
 #### OpenMBEE Architectural Model
 
@@ -18,7 +19,6 @@ The model is used to generate a document to describe the architecture and anothe
 
 The OpenMBEE Architectural Model model can be downloaded from GitHub in the arch_model repository. The engineering documents created from the model are accessible on [mms.openmbee.org](https://mms.openmbee.org/alfresco/mmsapp/mms.html#/projects/PROJECT-f2f8bbae-a00b-4e02-bbe8-6d84fa3c219e/master).
 
-<br>
 
 #### Cookbooks
 
@@ -38,10 +38,12 @@ The overall goal of the OpenSE Cookbook in conjunction with OpenMBEE is to commo
 
 Further information is available on the [OpenSE Cookbook wiki](https://openmbee.atlassian.net/l/cp/72KSfqxu).
 
-<br>
 
 #### Model Libraries
 
 The OpenSE Cookbook is accompanied by the OpenSE model library that provides model templates (e.g. to support ESEM), structural elements (e.g. for organizational charts), and behavioral elements to facilitate the authoring and analysis of models following the described patterns.
 
 A library of platform independent [re-usable behavioral models](https://github.com/Open-MBEE/Comodo/tree/master/Models/Devices) for different devices, such as lamps and motors, has been developed by the European Southern Observatory ([ESO](https://www.eso.org) to build Telescope and Instrument control and supervisor applications for different [software platforms](https://github.com/Open-MBEE/Comodo/blob/master/docs/OpenSourceBehaviouralModels.pptx).
+
+***
+[◀ Back to OpenMBEE](https://www.openmbee.org/) 
