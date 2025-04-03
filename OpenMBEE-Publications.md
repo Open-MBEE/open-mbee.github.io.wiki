@@ -1,3 +1,7 @@
+[◀ Back to OpenMBEE](https://www.openmbee.org/) 
+***
+
+
 [◀ Back to Publications](./Publications) 
 
 | Title                                                                                                                                                                                                                                                                                                                                                | Author                                                                                                                                                     | Location                                   |
@@ -32,3 +36,6 @@
 | [Dynamic Gate Product and Artifact Generation from System Models](https://ieeexplore.ieee.org/document/5747541)                                                                                                                                                                                                                                      | M.  Jackson,  C.  L.  Delp,  D.  Bindschadler,  M.  Sarrel, R.  Wollaeger, D. Lam                                                                          | IEEE AC 2011, Big Sky, Montana             |
 
 [◀ Back to Publications](./Publications) 
+
+***
+[◀ Back to OpenMBEE](https://www.openmbee.org/) 
