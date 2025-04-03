@@ -1,3 +1,6 @@
+[◀ Back to OpenMBEE](https://www.openmbee.org/) 
+***
+
 The Open MBEE Community utilizes a variety of resources available to open source projects. See how you can participate!
 <h2>OpenMBEE Community Resources</h2>
 <div class="row link-grid">
@@ -89,3 +92,6 @@ The Open MBEE Community utilizes a variety of resources available to open source
 <h2>OpenMBEE Pipeline</h2>
 
 <img class="img-fluid" src="https://github.com/Open-MBEE/open-mbee.github.io/blob/981c8629e007f25c99744056978ef8ac3677b724/images/process-diagram.png" alt="diagram showing overall process (Change Package - Traceable, Auditable, Repeatable) using JIRA and circleci. The phases include design (using magicdraw, maplembse, cameo systems modeler, jupyter, and View Editor), development (using GitHub), testing (using Postman and JUnit), and operation (using jfrog bintray, python package index, jcenter, and anaconda cloud)">
+
+***
+[◀ Back to OpenMBEE](https://www.openmbee.org/) 
