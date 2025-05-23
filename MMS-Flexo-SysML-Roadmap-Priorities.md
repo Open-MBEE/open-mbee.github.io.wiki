@@ -20,18 +20,18 @@
  
 | Service                         | Method                     | Endpoint                                                              | Notes                                              |
 |---------------------------------|----------------------------|------------------------------------------------------------------------|-----------------------------------------------------|
-| **ProjectService**             | updateProject PUT          | /projects/{projectId}                                       |                                                     |
-|                                 | deleteProject DELETE       | /projects/{projectId}                                     |                                                     |
+| **ProjectService**             | updateProject PUT          | /projects/{projectId}                                       |    Done                                                 |
+|                                 | deleteProject DELETE       | /projects/{projectId}                                     | Done                                                     |
 | **ElementNavigationService**     | getRelationshipsByRelatedElement GET | /projects/{projectId}/commits/{commitId}/elements/{relatedElementId}/relationships |    Done                              | 
 | **ProjectDataVersioningService** | createCommit POST          | /projects/{projectId}/commit?branchId={branchId}      |  Done                                                   |
 |                                 | getBranches GET            | /projects/{projectId}/branches                         | Done                                                    |
 |                                 | getBranchById GET           | /projects/{projectId}/branches/{branchId}           | Done                                                    |
 |                                 | createBranch POST           | /projects/{projectId}/branches                      | Done                                                     |
-|                                 | deleteBranch DELETE         | /projects/{projectId}/branches/{branchId}           |                                                     |
+|                                 | deleteBranch DELETE         | /projects/{projectId}/branches/{branchId}           |  Done                                                   |
 |                                 | getTags GET                 | /projects/{projectId}/tags                         | Done                                                     |
 |                                 | getTagById GET               | /projects/{projectId}/tags/{tagId}                | Done                                                     |
 |                                 | createTag POST              | /projects/{projectId}/tags                         | Done                                                     |
-|                                 | deleteTag DELETE            | /projects/{projectId}/tags/{tagId}                 |                                                    |
+|                                 | deleteTag DELETE            | /projects/{projectId}/tags/{tagId}                 |  Done                                                  |
 
  
 ### Low Priority – Target September
