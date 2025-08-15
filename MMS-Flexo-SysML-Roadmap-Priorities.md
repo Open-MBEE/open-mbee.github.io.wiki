@@ -47,7 +47,7 @@
 |                                | deleteQuery DELETE          | /projects/{projectId}/queries/{queryId}                          |        |
 |                                | executeQueryById GET        | /projects/{projectId}/queries/{queryId}/results                   |        |
 |                                | executeQuery GET            | /projects/{projectId}/query-results                               |      |
-|                                | POST                        |  /projects/{projectId}/query-results                          |        |
+|                                | POST                        |  /projects/{projectId}/query-results                          |  Done      |
 
 ### Longer Term – Potentially after September
  
