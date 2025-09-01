@@ -40,14 +40,14 @@
 |--------------------------------|----------------------------|------------------------------------------------------------------|--------|
 | **ProjectDataVersioningService** | getCommitChange GET        | /projects/{projectId}/commits/{commitId}/changes                 |        |
 |                                | getCommitChangeById GET    | /projects/{projectId}/commits/{commitId}/changes/{changeId}     |        |
-| **QueryService**               | getQueries GET             | /projects/{projectId}/queries                                    |        |
-|                                | getQueryById GET            | /projects/{projectId}/queries/{queryId}                          |        |
-|                                | createQuery POST            | /projects/{projectId}/queries                                    |        |
-|                                | updateQuery PUT             | /projects/{projectId}/queries/{queryId}                          |        |
-|                                | deleteQuery DELETE          | /projects/{projectId}/queries/{queryId}                          |        |
-|                                | executeQueryById GET        | /projects/{projectId}/queries/{queryId}/results                   |        |
-|                                | executeQuery GET            | /projects/{projectId}/query-results                               |      |
-|                                | POST                        |  /projects/{projectId}/query-results                          |  Done      |
+| **QueryService**               | getQueries GET             | /projects/{projectId}/queries                                    |   Done |
+|                                | getQueryById GET            | /projects/{projectId}/queries/{queryId}                          |  Done  |
+|                                | createQuery POST            | /projects/{projectId}/queries                                    |  Done  |
+|                                | updateQuery PUT             | /projects/{projectId}/queries/{queryId}                          |  Done |
+|                                | deleteQuery DELETE          | /projects/{projectId}/queries/{queryId}                          |  Done |
+|                                | executeQueryById GET        | /projects/{projectId}/queries/{queryId}/results                 | Done   |
+|                                | executeQuery GET            | /projects/{projectId}/query-results                            |use POST   |
+|                                | executeQuery POST           |  /projects/{projectId}/query-results                          |  Done      |
 
 ### Longer Term – Potentially after September
  
