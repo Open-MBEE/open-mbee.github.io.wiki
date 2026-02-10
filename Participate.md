@@ -13,7 +13,7 @@ The Open MBEE Community utilizes a variety of resources available to open source
 [<img width="20" height="20" src="https://github.com/Open-MBEE/open-mbee.github.io/blob/981c8629e007f25c99744056978ef8ac3677b724/images/vendor-logos/user-guide.png">Confluence](https://openmbee.atlassian.net/wiki/spaces/OPENMBEE/overview)
 
 
-## SysML Model Developer Resources
+## Open SysML Model Developer Resources
 [<img width="20" height="20" src="https://github.com/Open-MBEE/open-mbee.github.io/blob/981c8629e007f25c99744056978ef8ac3677b724/images/vendor-logos/google-groups.png">Google Group](https://groups.google.com/u/2/a/openmbee.org/g/opensysml)
 
 [<img width="20" height="20" src="https://github.com/Open-MBEE/open-mbee.github.io/blob/981c8629e007f25c99744056978ef8ac3677b724/images/vendor-logos/slack.png">Slack](https://join.slack.com/t/openmbee/shared_invite/zt-32hx8t2yp-ffifkzTCY0EvelMtM~A48g)
