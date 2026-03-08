@@ -38,6 +38,7 @@ The overall goal of the OpenSE Cookbook in conjunction with OpenMBEE is to commo
 
 Further information is available on the [OpenSE Cookbook wiki](https://openmbee.atlassian.net/l/cp/72KSfqxu).
 
+Acknowledgements: Many thanks to Nerijus Jankevicius' unwavering support in building executable systems models
 
 #### Model Libraries
 
