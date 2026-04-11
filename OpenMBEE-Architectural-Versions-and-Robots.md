@@ -14,5 +14,8 @@ Individual software projects such as MMS, View Editor and MDK retain their own v
 
 Given the broad level of loose coupling possible in integrated systems, the letter is just provided as an additional embellishment to indicate such considerations.
 
+New letters are assigned based on the potential for significant new changes. They don’t necessarily indicate any loss of backwards compatibility, deprecation or obsolescence.
+
+As in any opensource project, utility, relevance and priority is determined by those who commit to the repository and what the community determines through its collective conscious. 
 
 
