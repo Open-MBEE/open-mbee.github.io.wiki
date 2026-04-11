@@ -8,4 +8,11 @@ For example, version 1 of view editor ever would have been version A-1.0.0 to in
 
 For fun this version would take on the name of a futurama robot.
 
-Over time, as particular versions of MMS becaome mature enough on their own and people started attaching the robot name to the MMS. 
+Over time, as particular versions of MMS became mature enough on their own and people started attaching the robot name to the MMS. 
+
+Individual software projects such as MMS, View Editor and MDK retain their own version numbers following their own development trajectories. 
+
+Given the broad level of loose coupling possible in integrated systems, the letter is just provided as an additional embellishment to indicate such considerations.
+
+
+
