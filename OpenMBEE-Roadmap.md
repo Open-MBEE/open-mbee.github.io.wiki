@@ -13,3 +13,9 @@
 - Architecture E Scope (Codename: Execubots)
 —- high performance JSON Doc version of MMS
 —- abstraction layer for repositories 
+
+## Legacy
+A (Codename: Angleine)
+B (Codename: Bender)
+C
+D
