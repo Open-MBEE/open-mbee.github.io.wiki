@@ -1,8 +1,7 @@
-# Professional Biography: Christopher Delp
-
 ![Christopher Delp](https://github.com/user-attachments/assets/6cee0218-9be7-4634-a30a-372edb6d538b)
 
-# Professional Biography: Christopher Delp
+# Christopher Delp (Co-Founder)
+
 Christopher Delp is an industry-recognized leader in Digital Engineering, Model-Based Systems Engineering (MBSE), Systems Architecture, and Open-Source Systems Engineering. With over 25 years of comprehensive experience in systems and software engineering on flight projects at the Jet Propulsion Laboratory (JPL), his expertise spans the entire project lifecycle—from system architecture and design to the development and testing of safety-critical software.
 In his current capacity, Mr. Delp leads the JPL Digital Engineering Center, guiding the strategic vision for the laboratory's next-generation engineering capabilities. Concurrently, he is spearheading the AI transformation within the Computer-Aided Engineering (CAE) Systems and Software program. By integrating artificial intelligence into digital engineering methodologies, his work focuses on developing robust, intelligent software environments designed to accelerate aerospace innovation and streamline complex mission development.
 Throughout his career, Mr. Delp has driven innovation and established industry standards across several key domains:
