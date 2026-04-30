@@ -8,3 +8,7 @@ We gratefully acknowledge the commercial sponsors whose support helps sustain Op
 
 ## Sensmetry/Syside
 [![Syside](https://github.com/user-attachments/assets/40713fe9-1735-428c-8ca1-dcabd4d8455f)](https://sensmetry.com/syside/)
+
+## Planetary Utilities
+[![Planetary Utilities]("https://github.com/user-attachments/assets/d2fdaf6a-018f-4cc1-9dfc-d66d235352ea)](https://planetaryutilities.com)
+
