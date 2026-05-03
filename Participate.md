@@ -20,12 +20,14 @@ The Open MBEE Community utilizes a variety of resources available to open source
 
 [<img width="20" height="20" src="https://github.com/Open-MBEE/open-mbee.github.io/blob/981c8629e007f25c99744056978ef8ac3677b724/images/vendor-logos/ve.png">View Editor](https://mms.openmbee.org)
 
-[<img width="20" height="20" src="https://github.com/Open-MBEE/open-mbee.github.io/blob/master/images/vendor-logos/starforge_primary.png">Starforge SysML v2 Web Modeler Instance](https://sysmlv2viz.starforge.app/)
+[<img width="10%"src="https://github.com/Open-MBEE/open-mbee.github.io/blob/master/images/vendor-logos/starforge_primary.png">Starforge SysML v2 Web Modeler Instance](https://sysmlv2viz.starforge.app/)
 
-[<img width="20" height="20" src="https://github.com/Open-MBEE/open-mbee.github.io/blob/master/images/vendor-logos/starforge_primary.png">Starforge Flexo MMS Instance](https://experimental.starforge.app/)
+[<img width="10%" src="https://github.com/Open-MBEE/open-mbee.github.io/blob/master/images/vendor-logos/starforge_primary.png">Starforge Flexo MMS Instance](https://experimental.starforge.app/)
+
 `Bearer token = "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOiJmbGV4by1tbXMtYXVkaWVuY2UiLCJpc3MiOiJodHRwOi8vZmxleG8tbW1zLXNlcnZpY2VzIiwidXNlcm5hbWUiOiJ1c2VyMDEiLCJncm91cHMiOlsic3VwZXJfYWRtaW5zIl0sImV4cCI6MTgwMTIwOTYwMH0.xv6cRFq8KgtkuBJYGdwJSvgpktJUcWvsivSn9UJmwAk"`
 
-[<img width="20" height="20" src="https://github.com/Open-MBEE/open-mbee.github.io/blob/master/images/Syside.png">Syside Development Licenses](https://github.com/Open-MBEE/open-mbee.github.io/wiki/OpenMBEE-Sponsors)
+[<img width="10%" src="https://github.com/Open-MBEE/open-mbee.github.io/blob/master/images/Syside.png">Syside Development Licenses](https://github.com/Open-MBEE/open-mbee.github.io/wiki/OpenMBEE-Sponsors)
+
 Syside provides development licenses for OpenMBEE members. Please contact openmbee (at) openmbee.org
 
 ## OpenMBEE Developer Resources
