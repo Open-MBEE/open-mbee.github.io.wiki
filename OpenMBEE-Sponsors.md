@@ -9,12 +9,14 @@ We gratefully acknowledge the commercial sponsors whose support helps sustain Op
 ## Sensmetry/Syside
 Sensmetry/Syside provides SysML v2 development licenses for OpenMBEE members under the condition that the resulting artifacts (e.g. code, models) are 
 contributed to OpenMBEE under the Apache 2.0 license. Contact openmbee (at) openmbee.org for more information.
+
 <a href="https://sensmetry.com/syside/">
   <img src="https://github.com/user-attachments/assets/40713fe9-1735-428c-8ca1-dcabd4d8455f" width="50%" />
 </a>
 
 ## Planetary Utilities
 Planetary Utilities hosts free services on their infrastructure of Flexo MMS and SysML v2 Web Modeler for OpenMBEE members.
+
 <a href="https://github.com/Open-MBEE/open-mbee.github.io/wiki/Participate">
   <img src="https://github.com/user-attachments/assets/d2fdaf6a-018f-4cc1-9dfc-d66d235352ea" width="50%" />
 </a>
