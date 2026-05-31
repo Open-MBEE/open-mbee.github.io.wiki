@@ -6,6 +6,9 @@ The Open MBEE Community utilizes a variety of resources available to open source
 ## OpenMBEE Community Resources
 [<img width="20" height="20" src="https://github.com/Open-MBEE/open-mbee.github.io/blob/981c8629e007f25c99744056978ef8ac3677b724/images/vendor-logos/google-groups.png">Google Group](https://groups.google.com/u/2/a/openmbee.org/g/community)
 
+[<img width="20" height="20" src="https://github.com/Open-MBEE/open-mbee.github.io/blob/981c8629e007f25c99744056978ef8ac3677b724/images/vendor-logos/google-groups.png">Google Community Calendar](https://calendar.google.com/calendar/u/0?cid=Y19iMTMzNzdmMmU4Nzg2OWVhZTk0NjEyMzZkZmEyNmFkNDkwYWNjNWQ3MjE2ZjQ0ZWQ4ZWMzYzRkNzJlNTA5YmI1QGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20)
+
+
 [<img width="20" height="20" src="https://github.com/Open-MBEE/open-mbee.github.io/blob/981c8629e007f25c99744056978ef8ac3677b724/images/vendor-logos/slack.png">Slack](https://join.slack.com/t/openmbee/shared_invite/zt-32hx8t2yp-ffifkzTCY0EvelMtM~A48g)
 
 [<img width="20" height="20" src="https://github.com/Open-MBEE/open-mbee.github.io/blob/981c8629e007f25c99744056978ef8ac3677b724/images/vendor-logos/drive.png">Google Drive](https://drive.google.com/drive/folders/1-0gZYOUMf-ht56co9OumzvWxhS2C90rC)
