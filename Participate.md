@@ -23,7 +23,7 @@ The Open MBEE Community utilizes a variety of resources available to open source
 
 [<img width="20" height="20" src="https://github.com/Open-MBEE/open-mbee.github.io/blob/981c8629e007f25c99744056978ef8ac3677b724/images/vendor-logos/ve.png">View Editor](https://mms.openmbee.org)
 
-[<img width="10%" src="https://github.com/Open-MBEE/open-mbee.github.io/blob/master/images/vendor-logos/starforge_primary.png"> Starforge SysML v2 Web Modeler Instance](https://sysml.starforge.app/)
+[<img width="10%" src="https://github.com/Open-MBEE/open-mbee.github.io/blob/master/images/vendor-logos/starforge_primary.png"> Starforge SysML v2 Web Modeler Instance](https://sysml-public.starforge.app/)
 
 [<img width="10%" src="https://github.com/Open-MBEE/open-mbee.github.io/blob/master/images/vendor-logos/starforge_primary.png"> Starforge Flexo MMS Instance](https://experimental.starforge.app/)
 
