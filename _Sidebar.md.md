@@ -35,5 +35,8 @@
 
 ---
 
-🔗 [OpenSysML Wiki](https://github.com/Open-MBEE/opensysml.github.io/wiki/OpenSysML-Wiki)
-🌐 [openmbee.org](https://www.openmbee.org/) · [opensysml.org](https://opensysml.org)
+- 🔗 [OpenSysML Wiki](https://github.com/Open-MBEE/opensysml.github.io/wiki/OpenSysML-Wiki)
+- 🌐 [openmbee.org](https://www.openmbee.org/)
+- 🌐 [opensysml.org](https://opensysml.org)
+- 📐 [OMG SysML](https://www.omg.org/sysml/)
+- 🏛️ [INCOSE](https://www.incose.org/)
