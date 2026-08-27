@@ -40,3 +40,4 @@
 - 🌐 [opensysml.org](https://opensysml.org)
 - 📐 [OMG SysML](https://www.omg.org/sysml/)
 - 🏛️ [INCOSE](https://www.incose.org/)
+- 🧭 [NumFOCUS](https://numfocus.org/project/openmbee)
