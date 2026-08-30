@@ -1,6 +1,8 @@
 
 |Time|Title|Who|What|
+
 |13:00 - 13:10|Welcome|Who|What|
+
 |13:10 - 14:00|The integrator, Not the Expert: Oppenheimer, Groves, and the Systems-Thinking Model of Technical Leadership.|Adam Wade, LANL|
 A system cannot be understood solely by examining its individual components. Its behavior emerges from the interactions, dependencies, interfaces, constraints, feedback mechanisms, and relationships among those components. Consequently, technical leadership of a complex system requires more than disciplinary expertise. It requires the ability to see the larger problem.
 
