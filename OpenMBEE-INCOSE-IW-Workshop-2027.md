@@ -5,7 +5,7 @@
 - Showcase Open Source SysMLv2 efforts (OpenSysML runtime, open source SysML libraries)
 - Understanding open source in Systems Engineering - How do OpenMBEE, INCOSE, OMG fit together
 - SysML adoption
-- LANL Spotlight
+- Possible LANL Spotlight
  
 
 
