@@ -1,5 +1,4 @@
 #INCOSE IW OpenMBEE Workshop 2027
-[Draft Agenda IW 2027](Draft-Agenda-IW-2027)
 
 ## Draft Topics and Focus
 - Showcase Open Source SysMLv2 efforts (OpenSysML runtime, open source SysML libraries)
