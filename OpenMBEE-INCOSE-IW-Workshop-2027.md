@@ -1,6 +1,10 @@
 [Draft Agenda IW 2027](Draft-Agenda-IW-2027)
+#INCOSE IW OpenMBEE Workshop 2027
 
-## Scheduled Agenda
+## Draft Topics and Focus
+- 
+
+## Draft Scheduled Agenda
 |Time|Title|Who|What|
 | --- | --- | --- | --- |
 |13:00 - 13:10|Welcome|Who|What|
