@@ -1,4 +1,4 @@
-# Agenda
+# Agenda 09 25 2026 9am Pacific
 
 ## Apricot Integration
 
@@ -14,3 +14,6 @@ We also look forward to your early feedback to help guide the project's directio
 
 - Sysml-toolkit
 - OpenSysML
+
+Zoom Meeting 9 am pacific
+https://numfocus-org.zoom.us/my/openmbeezoomone
