@@ -10,10 +10,9 @@ We also look forward to your early feedback to help guide the project's directio
 [2]: https://github.com/Open-MBEE/sysml-toolkit "Sysml2-toolkit"
 [3]: https://apricot.tools "Apricot"
 
-## Updates
+## OpenSysML adds UML/SysML 1 automated migration 
 
-- Sysml-toolkit
-- OpenSysML
+Jason will demo the automated migration covering model, diagrams, MDZIP and Docgen!
 
 Zoom Meeting 9 am pacific
 https://numfocus-org.zoom.us/my/openmbeezoomone
