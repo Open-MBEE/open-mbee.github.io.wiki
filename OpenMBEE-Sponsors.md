@@ -16,7 +16,7 @@ contributed to OpenMBEE under the Apache 2.0 license. Contact openmbee (at) open
 
 ## Planetary Utilities
 Planetary Utilities hosts free services on their infrastructure of Flexo MMS and SysML v2 Web Modeler for OpenMBEE members.
-see the available resources at [Resources](https://github.com/Open-MBEE/open-mbee.github.io/wiki/Participate)
+see the available resources at [Resources](https://github.com/Open-MBEE/open-mbee.github.io/wiki/Participate-in-OpenMBEE-and-OpenSysML)
 
 <a href="https://planetaryutilities.com">
   <img src="https://github.com/user-attachments/assets/d2fdaf6a-018f-4cc1-9dfc-d66d235352ea" width="50%" />
