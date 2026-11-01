@@ -15,7 +15,7 @@
   - [Community Publications](https://github.com/Open-MBEE/open-mbee.github.io/wiki/Community-Publications)
 - 🤝 Get Involved
   - [Contribute](https://github.com/Open-MBEE/open-mbee.github.io/wiki/Contribute)
-  - [Participate](https://github.com/Open-MBEE/open-mbee.github.io/wiki/Participate)
+  - [Participate](https://github.com/Open-MBEE/open-mbee.github.io/wiki/Participate-in-OpenMBEE-and-OpenSysML)
 - 👥 Leadership & Sponsors
   - [OpenMBEE Leadership](https://github.com/Open-MBEE/open-mbee.github.io/wiki/OpenMBEE-Leadership)
   - [OpenMBEE Leadership: Christopher Delp](<https://github.com/Open-MBEE/open-mbee.github.io/wiki/OpenMBEE-Leadership:-Christopher-Delp>)
