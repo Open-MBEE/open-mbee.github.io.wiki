@@ -29,7 +29,7 @@ OpenMBEE is an open community of engineering practitioners, software developers,
 ## Get Involved
 
 - 🤝 [Contribute](https://github.com/Open-MBEE/open-mbee.github.io/wiki/Contribute)
-- 💬 [Participate](https://github.com/Open-MBEE/open-mbee.github.io/wiki/Participate)
+- 💬 [Participate](https://github.com/Open-MBEE/open-mbee.github.io/wiki/Participate-in-OpenMBEE-and-OpenSysML)
 - 💻 [OpenMBEE Slack](https://join.slack.com/t/openmbee/shared_invite/zt-ec86jsqc-3VJNYM4a5Drx0v1n70~C8A) — chat with the community in real time
 - 🗨️ [OpenSysML Forum](https://github.com/Open-MBEE/opensysml.github.io/wiki) — discuss and share MBSE and Digital Engineering practices with the OpenMBEE and OpenSysML communities
 
