@@ -22,7 +22,6 @@
   - [OpenMBEE Sponsors](https://github.com/Open-MBEE/open-mbee.github.io/wiki/OpenMBEE-Sponsors)
 - 🗓️ Meetings & Events
   - [Committers Weekly Meeting](https://github.com/Open-MBEE/open-mbee.github.io/wiki/Committers-Weekly-Meeting)
-  - [OpenMBEE INCOSE IW Workshop 2027](https://github.com/Open-MBEE/open-mbee.github.io/wiki/OpenMBEE-INCOSE-IW-Workshop-2027)
   - [meeting051617](https://github.com/Open-MBEE/open-mbee.github.io/wiki/meeting051617)
   - [meet040417](https://github.com/Open-MBEE/open-mbee.github.io/wiki/meet040417)
   - [meet041117](https://github.com/Open-MBEE/open-mbee.github.io/wiki/meet041117)
