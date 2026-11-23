@@ -30,7 +30,17 @@ OpenSysML is the SysML v2–focused arm of the OpenMBEE community — practition
 | <img src="https://github.com/Open-MBEE/open-mbee.github.io/raw/981c8629e007f25c99744056978ef8ac3677b724/images/vendor-logos/google-groups.png" width="20"> [Google Group](https://groups.google.com/u/2/a/openmbee.org/g/opensysml) | OpenSysML discussion list |
 | <img src="https://github.com/Open-MBEE/open-mbee.github.io/raw/981c8629e007f25c99744056978ef8ac3677b724/images/vendor-logos/slack.png" width="20"> [Slack](https://join.slack.com/t/openmbee/shared_invite/zt-32hx8t2yp-ffifkzTCY0EvelMtM~A48g) | Real-time community chat |
 | <img src="https://github.com/Open-MBEE/open-mbee.github.io/raw/master/images/vendor-logos/starforge_primary.png" width="20"> [Starforge SysML v2 Web Modeler Instance](https://sysml-public.starforge.app/) | Public SysML v2 web modeler |
-| <img src="https://github.com/Open-MBEE/open-mbee.github.io/raw/master/images/vendor-logos/starforge_primary.png" width="20"> [Starforge Flexo MMS Instance](https://experimental.starforge.app/) | Experimental Flexo MMS instance |
+| <img src="https://github.com/Open-MBEE/open-mbee.github.io/raw/master/images/vendor-logos/starforge_primary.png" width="20"> Starforge Flexo MMS Instance (see instructions below) | Experimental Flexo MMS instance |
+
+**Starforge Flexo MMS Instance (Experimental)**
+
+To connect, copy the URL and bearer token below into your client.
+
+> ⚠️ This is a public instance for testing only. Data is not backed up, and anything you upload may be visible to other users.
+
+```
+https://experimental.starforge.app/
+```
 
 ```
 Bearer token = "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOiJmbGV4by1tbXMtYXVkaWVuY2UiLCJpc3MiOiJodHRwOi8vZmxleG8tbW1zLXNlcnZpY2VzIiwidXNlcm5hbWUiOiJ1c2VyMDEiLCJncm91cHMiOlsic3VwZXJfYWRtaW5zIl0sImV4cCI6MTgwMTIwOTYwMH0.xv6cRFq8KgtkuBJYGdwJSvgpktJUcWvsivSn9UJmwAk"
